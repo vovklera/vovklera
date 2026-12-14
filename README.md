@@ -1,10 +1,10 @@
 ## 👋 Hi, I'm Valeriia Vovk
 
-# Junior Fullstack Developer | React • Next.js • Node.js
+# Junior Frontend / Fullstack Developer | React • Next.js • Node.js
 
 Junior Fullstack Developer improving skills in building responsive web applications using React, TypeScript, and Next.js. Also developing backend skills with Node.js and Express.js.
 Experienced with REST APIs, Git, GitHub, and MongoDB. Worked on team projects with shared responsibilities and meeting deadlines.
-Currently improving my frontend skills and learning full-stack development. Open to gaining real project experience and growing in a professional environment. 🌱
+Currently improving my frontend skills and learning full-stack development. Open to gaining real project experience and growing in a professional environment.
 
 ## 📌 Tech Stack
 **Frontend**
@@ -14,6 +14,7 @@ Currently improving my frontend skills and learning full-stack development. Open
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=React&logoColor=37ebff)
 ![Next.js](https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=Next.js&logoColor=000000)
 ![HTML5](https://img.shields.io/badge/HTML5-ff6326?style=for-the-badge&logo=HTML5&logoColor=ffffff)
+![Tailwind css](https://img.shields.io/badge/tailwind_css-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=31a8d4)
 ![CSS3](https://img.shields.io/badge/CSS3-3c6aff?style=for-the-badge&logo=css&logoColor=ffffff)
 
 **Backend**
@@ -31,6 +32,7 @@ Currently improving my frontend skills and learning full-stack development. Open
 ![VS Code](https://img.shields.io/badge/VS%20Code-218be3?style=for-the-badge&logo=VS%20code&logoColor=218be3)
 ![WebStorm](https://img.shields.io/badge/WebStorm-00bcac?style=for-the-badge&logo=WebStorm&logoColor=ffffff)
 ![NPM](https://img.shields.io/badge/NPM-ffffff?style=for-the-badge&logo=npm&logoColor=ffffff&color=cf192b)
+![Swagger](https://img.shields.io/badge/Swagger-2f302f?style=for-the-badge&logo=swagger&logoColor=#5EA2D)
 ![Figma](https://img.shields.io/badge/Figma-ffffff?style=for-the-badge&logo=figma&logoColor=ffffff&color=ff4b3d)
 ![Trello](https://img.shields.io/badge/Trello-ffffff?style=for-the-badge&logo=trello&logoColor=ffffff&color=195ac2)
 
